@@ -1,0 +1,7 @@
+allow-unwrap-in-tests = true
+too-many-lines-threshold = 70
+too-many-arguments-threshold = 5
+disallowed-types = [
+    { path = "std::collections::HashMap", reason = "use probemap::HashMap" },
+    { path = "std::collections::HashSet", reason = "use probemap::HashSet or probemap::HashMap" },
+]
